@@ -2,7 +2,7 @@ name: Check for upstream ChatGPT Linux preview updates
 
 on:
   schedule:
-    - cron: "7,22,37,52 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       force:

@@ -164,7 +164,7 @@ Pull requests that include the upstream version, hash, build result, and runtime
 
 ### Automatic update pull requests
 
-The `Check for upstream ChatGPT Linux preview updates` workflow polls the upstream HTTP `ETag` every 15 minutes on a best-effort GitHub Actions schedule. When the artifact changes, it:
+The `Check for upstream ChatGPT Linux preview updates` workflow polls the upstream HTTP `ETag` once an hour on a best-effort GitHub Actions schedule. When the artifact changes, it:
 
 1. downloads the new Debian package and validates its package name and architecture;
 2. reads the Debian version and calculates its Nix SHA-256 hash;
@@ -172,7 +172,7 @@ The `Check for upstream ChatGPT Linux preview updates` workflow polls the upstre
 4. runs `nix flake check --print-build-logs`;
 5. creates or refreshes the `automation/update-chatgpt` pull request.
 
-The PR is never merged automatically. A build failure is recorded in the PR and fails the updater run. A successful Nix build still cannot prove that the Electron GUI works, so runtime testing remains a manual merge requirement. GitHub scheduled workflows may run late; the 15-minute interval is a polling target, not a delivery guarantee.
+The PR is never merged automatically. A build failure is recorded in the PR and fails the updater run. A successful Nix build still cannot prove that the Electron GUI works, so runtime testing remains a manual merge requirement. GitHub scheduled workflows may run late; the hourly interval is a polling target, not a delivery guarantee.
 
 ## Security and trademarks
 

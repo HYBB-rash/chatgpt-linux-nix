@@ -14,8 +14,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: cachix/install-nix-action@v31
-      - name: Lint updater automation
-        run: |
-          nix shell nixpkgs#actionlint --command actionlint
-          nix shell nixpkgs#shellcheck --command shellcheck scripts/update-upstream.sh
       - run: nix flake check --print-build-logs

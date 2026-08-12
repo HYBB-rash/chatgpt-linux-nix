@@ -167,7 +167,7 @@ stdenv.mkDerivation {
   '';
 
   meta = {
-    description = "Community Nix package for the OpenAI ChatGPT and Codex desktop preview";
+    description = "Personal-use Nix package for the OpenAI ChatGPT and Codex desktop preview";
     homepage = "https://openai.com/index/introducing-the-codex-app/";
     license = lib.licenses.unfree;
     mainProgram = "chatgpt";

@@ -8,8 +8,10 @@
 
 Run the official OpenAI ChatGPT/Codex desktop **Linux preview** on NixOS or any Linux distribution with Nix. This flake packages the official `chatgpt_amd64.deb`, supplies its Electron runtime libraries, and applies a compatibility workaround for a startup crash found with existing Codex projects.
 
+**Maintainer:** [HYBB-rash](https://github.com/HYBB-rash)
+
 > [!IMPORTANT]
-> This is a community-maintained Nix package, not an official OpenAI repository. It downloads an official preview artifact from OpenAI's `oaistatic.com` CDN without redistributing it. OpenAI's [public Codex app announcement](https://openai.com/index/introducing-the-codex-app/) currently documents macOS and Windows availability, so treat this Linux build as unsupported preview software.
+> This is a personal-use Nix package maintained by HYBB-rash, not an official OpenAI repository. It is shared as-is for others who may find it useful; timely fixes and upstream updates are not guaranteed. The package downloads an official preview artifact from OpenAI's `oaistatic.com` CDN without redistributing it. OpenAI's [public Codex app announcement](https://openai.com/index/introducing-the-codex-app/) currently documents macOS and Windows availability, so treat this Linux build as unsupported preview software.
 
 ## Quick start
 

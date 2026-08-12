@@ -8,8 +8,10 @@
 
 在 NixOS 或装有 Nix 的其他 Linux 发行版上运行 OpenAI 官方 ChatGPT/Codex 桌面应用的 **Linux 预览构件**。本 flake 打包官方 `chatgpt_amd64.deb`，补齐 Electron 运行库，并修复复用现有 Codex 项目状态时出现的启动崩溃。
 
+**维护者：** [HYBB-rash](https://github.com/HYBB-rash) 本人
+
 > [!IMPORTANT]
-> 这是社区维护的 Nix 软件包，不是 OpenAI 官方仓库。构建过程直接从 OpenAI 的 `oaistatic.com` CDN 下载官方预览构件，本仓库不重新分发该二进制。OpenAI 的 [Codex App 公开公告](https://openai.com/index/introducing-the-codex-app/) 目前只说明 macOS 和 Windows 可用，因此请把这个 Linux 构件视为不受官方支持的预览软件。
+> 这是 HYBB-rash 本人维护的自用 Nix 软件包，不是 OpenAI 官方仓库。项目按现状公开，方便有需要的人复用，但不保证及时跟进上游更新或修复问题。构建过程直接从 OpenAI 的 `oaistatic.com` CDN 下载官方预览构件，本仓库不重新分发该二进制。OpenAI 的 [Codex App 公开公告](https://openai.com/index/introducing-the-codex-app/) 目前只说明 macOS 和 Windows 可用，因此请把这个 Linux 构件视为不受官方支持的预览软件。
 
 ## 快速运行
 

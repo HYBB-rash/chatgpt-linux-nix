@@ -164,7 +164,7 @@ OpenAI 下载地址会滚动更新。升级时不能只改哈希，应重新检�
 
 ### 自动更新 PR
 
-`Check for upstream ChatGPT Linux preview updates` 工作流会按 GitHub Actions 的尽力调度机制，每 15 分钟检查一次上游 HTTP `ETag`。发现构件变化后会：
+`Check for upstream ChatGPT Linux preview updates` 工作流会按 GitHub Actions 的尽力调度机制，每小时检查一次上游 HTTP `ETag`。发现构件变化后会：
 
 1. 下载新版 Debian 软件包，并校验包名和架构；
 2. 读取 Debian 版本并计算 Nix SHA-256 哈希；
@@ -172,7 +172,7 @@ OpenAI 下载地址会滚动更新。升级时不能只改哈希，应重新检�
 4. 运行 `nix flake check --print-build-logs`；
 5. 创建或刷新 `automation/update-chatgpt` PR。
 
-工作流绝不会自动合并 PR。构建失败会记录在 PR 中，同时让更新任务失败。Nix 构建成功仍不能证明 Electron 图形界面可正常运行，因此合并前仍需人工做运行测试。GitHub 定时任务可能延迟，15 分钟是轮询目标，不是时效保证。
+工作流绝不会自动合并 PR。构建失败会记录在 PR 中，同时让更新任务失败。Nix 构建成功仍不能证明 Electron 图形界面可正常运行，因此合并前仍需人工做运行测试。GitHub 定时任务可能延迟，每小时一次是轮询目标，不是时效保证。
 
 ## 安全与商标
 
